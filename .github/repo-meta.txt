@@ -1,0 +1,23 @@
+# GitHub repo metadata for freebase-cloud/timescaledb-mcp-server
+
+DESCRIPTION (About field / Google title tag):
+TimescaleDB MCP server — free cloud TimescaleDB hypertables for Claude, ChatGPT and time-series AI agents
+
+HOMEPAGE:
+https://freebase.cloud
+
+TOPICS (14):
+mcp
+mcp-server
+timescaledb
+timescale
+time-series
+postgres
+postgresql
+database
+claude
+chatgpt
+ai-agent
+free
+model-context-protocol
+dbaas
